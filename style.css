@@ -1,0 +1,423 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+input {
+  width: auto;
+}
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(222, 219, 219);
+  height: 100%;
+  max-width: 1400px;
+  width: 100%;
+  height: 50px;
+  margin: 0px;
+  top: 0;
+  z-index: 1;
+  position: fixed;
+}
+.header-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  max-width: 1400px;
+  width: 100%;
+}
+.logo {
+  padding: 10px;
+  gap: 20px;
+}
+/* NAV-BAR */
+.navigation ul {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+.navigation ul li {
+  list-style: none;
+}
+
+.navigation ul li a {
+  text-decoration: none;
+  color: black;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-size: 14.5px;
+}
+.navigation ul li a:hover {
+  background-color: rgb(117, 115, 115);
+  color: white;
+  transition: 0.2s;
+}
+.nav-icons {
+  display: flex;
+  flex-direction: row;
+}
+.nav-icons a {
+  padding: 10px;
+  gap: 10px;
+  border-radius: 5px;
+}
+.nav-icons a:hover {
+  background-color: grey;
+  color: white;
+}
+#menu-toggle {
+  display: none;
+}
+
+.hamburger {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* RESPONSIVE HEADER DESIGN FOR TABLET VIEW & SMALLER DEVICES */
+@media (max-width: 768px) {
+  .navigation {
+    display: none;
+    position: absolute;
+    top: 50px;
+    left: 0;
+    width: 100%;
+    background: white;
+    gap: 20px;
+    padding:0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+  }
+
+  .navigation ul{
+    flex-direction: column;
+    align-items: start;
+    gap: 0;
+    padding: 0;
+    width: 100%;;
+  }
+  .navigation ul li{
+    width: 100%;
+  }
+  .navigation ul li a{
+    text-align: justify;
+    padding: 10px;
+    width: 100%;
+    display: block;
+  }
+  .navigation ul li a:hover{
+    background-color: grey;
+    color: white;
+  }
+
+  .hamburger {
+    display: block;
+    padding: 10px 0;
+  }
+  #menu-toggle:checked + .hamburger + .navigation {
+    display: flex;
+  }
+  .nav-icons {
+    display: none;
+    justify-content: center;
+    gap: 20px;
+    font-size: 20px;
+    margin-top: 10px;
+  }
+}
+/* END OF RESPONSIVE HEADER DESIGN FOR TABLET VIEW & SMALLER DEVICES */
+
+/* MAIN */
+main section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+  gap: 20px;
+  position: relative;
+}
+/* HOME SECTION */
+#home {
+  background-image: url("https://images.unsplash.com/photo-1710073505347-8e892c1922e9?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8c2hvcHBpbmclMjBtYWxsJTIwY2xvdGhlcyUyMGxpbmV8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=1200");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  color: black;
+}
+.home-content {
+  text-align: center;
+}
+.home-txt {
+  color: white;
+  border-radius: 10px;
+  padding: 5px;
+}
+.home-txt h3 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 30px;
+  font-weight: 600;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.home-txt p {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+  padding: 10px;
+}
+.home-txt .para {
+  background-color: white;
+  color: black;
+  border-radius: 20px;
+  /* font-weight: 550; */
+}
+.home-btn {
+  padding: 20px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.home-btn a {
+  font-family: "Times New Roman", Times, serif;
+  text-decoration: none;
+  background-color: rgb(23, 23, 23);
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+}
+.home-btn a:hover {
+  background-color: white;
+  color: black;
+  transition: 0.2s;
+}
+/* END OF HOME SECTION */ 
+
+/* RESPONSIVE HOME BUTTON DESIGN FOR TABLET AND SMALLER DEVICES  */
+@media (max-width: 768px) {
+ .home-btn{
+   display: flex;
+   flex-direction: column;
+   width: 100%;
+ }
+}
+/* END OF RESPONSIVE HOME BUTTON DESIGN FOR TABLET AND SMALLER DEVICES  */
+#sales {
+  background-color: #dddddd;
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  /* height: 60%; */
+  width: 90%;
+  padding: 20px;
+  border: 1px black;
+}
+.grid-item {
+  position: relative;
+  overflow: hidden;
+  background-color: #ddd;
+  text-align: center;
+  border-radius: 8px;
+  border: 2px black;
+}
+.grid-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background-color: rgb(239, 238, 238);
+  /* height: 30%; */
+  color: black;
+  /* align-items: center; */
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 400;
+  padding: 25px;
+}
+
+.overlay h3 {
+  padding: 5px;
+}
+.overlay p {
+  padding-bottom: 4px;
+}
+.overlay .btn {
+  border-radius: 5px;
+  background-color: black;
+  padding: 5px 10px;
+  text-decoration: none;
+  color: white;
+}
+
+.view-more {
+  border-radius: 5px;
+  background-color: black;
+  padding: 10px;
+  margin-top: 60px;
+}
+.view-more a {
+  text-decoration: none;
+  color: white;
+}
+
+/* RESPONSIVE DESIGN FOR SALES SECTION GRID  */
+
+/* RESPONSIVE DESIGN FOR TABLET TO SMALL LAPTOP VIEW */
+@media (min-width: 769px) and (max-width: 1024px) {
+  #sales {
+    height: auto;
+  }
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    /* height: 70%; */
+  }
+  .overlay {
+    /* height: 25%; */
+    padding: 20px;
+  }
+  .overlay p {
+    font-size: 13px;
+    padding: 5px;
+  }
+
+  .view-more {
+    margin-top: 80px;
+  }
+}
+/* END OF RESPONSIVE DESIGN FOR TABLET TO SMALL LAPTOP VIEW */
+
+/* RESPONSIVE DESIGN FOR MOBILE TO TABLET VIEW */
+@media (min-width: 577px) and (max-width: 768px) {
+  #sales {
+    height: auto;
+  }
+  .sales-content {
+    margin-top: 40px;
+    text-align: center;
+  }
+  .grid-container {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    /* height: 77%; */
+  }
+  .overlay {
+    /* height: 35%; */
+    padding: 20px;
+  }
+
+  .view-more {
+    margin: 10px;
+  }
+}
+/* END OF RESPONSIVE DESIGN FOR MOBILE TO TABLET VIEW */
+
+/* RESPONSIVE DESIGN FOR MOBILE VIEW ONLY */
+@media (max-width: 576px) {
+  #sales {
+    height: auto;
+  }
+  .sales-content {
+    margin-top: 15px;
+    text-align: center;
+  }
+  .grid-container {
+    grid-template-columns: repeat(1, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    /* height:40%; */
+    width: 80%;
+  }
+  .overlay {
+    /* height: auto; */
+    padding: 15px;
+  }
+  .overlay h3 {
+    font-size: 13px;
+    padding: 0px;
+  }
+
+  .view-more {
+    margin-top: 0;
+    margin-bottom:40px;
+  }
+/* END OF RESPONSIVE DESIGN FOR MOBILE VIEW ONLY */
+}
+/* END OF RESPONSIVE DESIGN FOR SALES SECTION GRID */
+footer {
+  background-color: black;
+  color: white;
+}
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 40px;
+  line-height: 1.5;
+}
+.footer-section h3 {
+  font-size: 20px;
+  font-weight: 500;
+  padding: 20px 0;
+}
+.footer-content p {
+  font-size: 14px;
+  padding: 10px 0;
+}
+.social-media a {
+  text-decoration: none;
+  color: rgb(36, 232, 232);
+  gap: 15px;
+  margin-right: 15px;
+  font-size: 1.1rem;
+  transition: color 0.1s;
+}
+.social-media a:hover {
+  color: white;
+}
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: rgb(207, 205, 205);
+  font-size: 14px;
+}
+/* RESPONSIVE FOOTER DESIGN */
+
+/* RESPONSIVE DESIGN FOR TABLET VIEW */
+@media (max-width: 768px) {
+  .footer-content {
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: space-between;
+    gap: 20px;
+  }
+}
+/* END OF RESPONSIVE DESIGN FOR TABLET VIEW */
+
+/* RESPONSIVE DESIGN FOR MOBILE VIEW ONLY */
+@media (max-width: 576px) {
+  .footer-content {
+    grid-template-columns: repeat(1, 1fr);
+    justify-content: space-between;
+    gap: 20px;
+  }
+}
+/* END OF RESPONSIVE DESIGN FOR MOBILE VIEW ONLY */
+
+/* END OF RESPONSIVE FOOTER DESIGN */

@@ -1,0 +1,5 @@
+When creating this design, I wanted it to feel clean, modern, and easy to navigate. I used Flexbox and CSS Grid to organize the layout so that everything stays well-aligned and adjusts smoothly across different screen sizes. For smaller devices, I made the navigation turn into a simple hamburger menu, which keeps the header uncluttered and makes it more user-friendly.
+
+I went with a neutral color scheme — mostly whites, grays, and blacks — to give the site a professional and minimal look. The fonts are mostly sans-serif for readability, with a bit of “Times New Roman” mixed in to give it more personality. Each section has enough spacing and padding to make the content easy on the eyes, and I also added hover effects to make the page feel interactive and responsive to user actions.
+
+Overall, the goal when designing this landing page was to design something simple, elegant, and adaptable — a layout that looks good on any screen and feels intuitive to use.
